@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autenticação de Cédulas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main class="container">
+    <header>
+      <h1>Autenticação de Cédulas</h1>
+      <p>Informe as medidas extraídas da imagem da cédula para saber se ela é verdadeira ou falsificada.</p>
+    </header>
+
+    <form id="banknote-form">
+      <div class="fields">
+        <label>
+          Variância
+          <input type="number" id="variance" step="any" required>
+        </label>
+        <label>
+          Assimetria
+          <input type="number" id="skewness" step="any" required>
+        </label>
+        <label>
+          Curtose
+          <input type="number" id="curtosis" step="any" required>
+        </label>
+        <label>
+          Entropia
+          <input type="number" id="entropy" step="any" required>
+        </label>
+      </div>
+
+      <div class="examples">
+        <span>Preencher com exemplo:</span>
+        <button type="button" class="example-button" onclick="fillExample('genuine')">Cédula verdadeira</button>
+        <button type="button" class="example-button" onclick="fillExample('fake')">Cédula falsificada</button>
+      </div>
+
+      <button type="submit" class="main-button">Classificar</button>
+    </form>
+
+    <section id="result" class="result hidden"></section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+
+</html>
