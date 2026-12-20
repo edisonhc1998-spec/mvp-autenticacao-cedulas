@@ -28,8 +28,6 @@ Modelo escolhido: **SVM com dados padronizados**, que acertou 100% das cédulas 
 
 ### 1. Back-end (API)
 
-### 1. Back-end (API)
-
 Dentro da pasta `api`, crie e ative um ambiente virtual:
 
 ```
