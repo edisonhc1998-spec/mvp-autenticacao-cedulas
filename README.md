@@ -28,6 +28,8 @@ Modelo escolhido: **SVM com dados padronizados**, que acertou 100% das cédulas 
 
 ### 1. Back-end (API)
 
+### 1. Back-end (API)
+
 Dentro da pasta `api`, crie e ative um ambiente virtual:
 
 ```
@@ -35,6 +37,14 @@ python -m venv venv
 venv\Scripts\activate        (Windows)
 source venv/bin/activate     (Linux/Mac)
 ```
+
+Se você tiver mais de uma versão do Python no Windows (por exemplo, a 3.14), crie o ambiente apontando para a 3.13:
+
+```
+py -3.13 -m venv venv
+```
+
+Sempre que abrir um terminal novo, ative o ambiente de novo com `venv\Scripts\activate` antes de rodar a API ou os testes. Quando ele está ativo, aparece `(venv)` no começo da linha.
 
 Instale as dependências:
 
