@@ -28,35 +28,21 @@ Modelo escolhido: **SVM com dados padronizados**, que acertou 100% das cédulas 
 
 ### 1. Back-end (API)
 
-Dentro da pasta `api`, crie e ative um ambiente virtual:
+No Windows, é só dar dois cliques no arquivo `api/start_api.bat`. Na primeira vez ele cria o ambiente virtual e instala as dependências, e depois sobe a API. Para rodar os testes, dê dois cliques em `api/run_tests.bat` (depois de ter rodado o `start_api.bat` pelo menos uma vez).
+
+Para fazer pelo terminal (ou no Linux/Mac), dentro da pasta `api`:
 
 ```
 python -m venv venv
 venv\Scripts\activate        (Windows)
 source venv/bin/activate     (Linux/Mac)
-```
-
-Se você tiver mais de uma versão do Python no Windows (por exemplo, a 3.14), crie o ambiente apontando para a 3.13:
-
-```
-py -3.13 -m venv venv
-```
-
-Sempre que abrir um terminal novo, ative o ambiente de novo com `venv\Scripts\activate` antes de rodar a API ou os testes. Quando ele está ativo, aparece `(venv)` no começo da linha.
-
-Instale as dependências:
-
-```
 pip install -r requirements.txt
-```
-
-Suba a API:
-
-```
 python app.py
 ```
 
-A API fica disponível em http://127.0.0.1:5000. Ao abrir esse endereço, você é levado à documentação (escolha **Swagger**), onde dá para testar a rota `POST /prediction`.
+Sempre que abrir um terminal novo, ative o ambiente de novo antes de rodar a API ou os testes.
+
+A API fica disponível em http://127.0.0.1:5000. Ao abrir esse endereço, você é levado a documentação, onde da para testar a rota `POST /prediction`.
 
 ### 2. Front-end
 
